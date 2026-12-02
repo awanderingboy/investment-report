@@ -2,14 +2,14 @@
   "exchange_rate_note": "달러 종목은 달러 기준으로 저장",
   "cash": {
     "krw": 8419062,
-    "usd": -6208
+    "usd": -6263
   },
   "category1": [
     {
       "ticker": "GOOGL",
       "name": "알파벳A",
-      "shares": 14.338976,
-      "avg_price": 340.0883,
+      "shares": 14.424286,
+      "avg_price": 339.8101,
       "currency": "USD",
       "daily_buy": 25,
       "dca_alert": true,
@@ -18,8 +18,8 @@
     {
       "ticker": "FCX",
       "name": "프리포트맥모란",
-      "shares": 32.531813,
-      "avg_price": 63.6313,
+      "shares": 32.720777,
+      "avg_price": 63.5694,
       "currency": "USD",
       "daily_buy": 10,
       "dca_alert": true,
@@ -28,8 +28,8 @@
     {
       "ticker": "VOO",
       "name": "VOO",
-      "shares": 7.081618,
-      "avg_price": 659.1003,
+      "shares": 7.111038,
+      "avg_price": 659.186,
       "currency": "USD",
       "daily_buy": 20,
       "dca_alert": true,
@@ -121,7 +121,7 @@
   ],
   "category3": [],
   "last_updated": "2026-05-27",
-  "last_dca_date": "2026-12-01",
+  "last_dca_date": "2026-12-02",
   "pending_actions": [
     {
       "id": "nvda_split_buy_20260527",
