@@ -325,5 +325,12 @@
     "status": "sent",
     "run_id": "34173230358",
     "event_name": "schedule"
+  },
+  "2026-12-10": {
+    "sent_at": "2026-12-10T19:27:13+09:00",
+    "report_type": "daily",
+    "status": "sent",
+    "run_id": "48524441499",
+    "event_name": "schedule"
   }
 }
